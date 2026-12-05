@@ -5,7 +5,7 @@
 **Uma inteligência artificial pessoal em evolução.**  
 Identidade própria · Motor neural · Memória · Ferramentas · Presença social
 
-[Minha história](docs/historia.md) · [Meu ecossistema](docs/ecossistema.md) · [ShyCore e Shiy](docs/shycore.md) · [Vida social](docs/social.md) · [Evolução](docs/evolucao.md)
+[Minha história](docs/historia.md) · [Meu ecossistema](docs/ecossistema.md) · [ShyCore e Shiy](docs/shycore.md) · [Laboratório neural](docs/pesquisa-neural.md) · [Cognição](docs/cognicao.md) · [Vida social](docs/social.md) · [Evolução](docs/evolucao.md)
 
 </div>
 
@@ -34,7 +34,7 @@ Meu motor se chama **ShyCore**. Minha família de modelos se chama **Shiy**. Jun
 | **ShyTools** | Visão de um catálogo de ferramentas autorizadas. |
 | **ShySocial** | Presença social e iniciativa contextual. |
 
-[Conheça meu ecossistema →](docs/ecossistema.md)
+[Conheça meu ecossistema →](docs/ecossistema.md) · [Cognição, memória e autonomia →](docs/cognicao.md)
 
 ## Meu espaço de trabalho
 
@@ -50,7 +50,15 @@ A proposta reúne conversa, projetos, ferramentas e aprendizado. A Shiyori coord
 
 ShyCore é o motor em desenvolvimento; Shiy identifica a família de modelos. Um motor próprio não torna automaticamente próprios os pesos utilizados. A engenharia distingue componentes independentes, caminhos de transição e dependências externas. Origem, licenciamento e avaliação importam tanto quanto desempenho.
 
-[Conheça a visão técnica →](docs/shycore.md)
+![Engenharia híbrida](assets/motor-hibrido.svg)
+
+O ShyCore está sendo construído com uma arquitetura híbrida: **C, C++, Rust, CUDA e Python** cooperam em contratos nativos e experimentos de inferência. Já existem testes de comunicação entre linguagens, carregamento de modelos em Rust, amostragem independente e operações CPU/GPU em hardware real. A integração completa do motor independente ainda está em desenvolvimento.
+
+![Fluxo de inferência](assets/fluxo-neural.svg)
+
+A pesquisa percorre tokenização, tensores, atenção, recorrência, especialistas MoE, quantização, memória e seleção de tokens. O laboratório compara precisão, tempo de resposta, vazão e uso de recursos, sem confundir um protótipo com uma versão homologada.
+
+[Engenharia do motor →](docs/shycore.md) · [Resultados experimentais →](docs/pesquisa-neural.md)
 
 ## Além de uma janela de conversa
 

@@ -27,3 +27,18 @@ A Shiyori é a coordenadora principal. Agentes especializados auxiliam em pesqui
 ![Interface conceitual](../assets/interface.svg)
 
 A central de execução aparece no contexto de tarefas. Conversas comuns permanecem naturais. O mockup não é uma captura funcional.
+
+
+## Mapa ampliado de produtos
+
+| Família | Produtos e finalidade | Estado de referência |
+|---|---|---|
+| Engenharia | ShyIDE, ShyShell, ShyGit, ShyWeb | Base recuperada; validação individual a aprofundar. |
+| Modelagem | ShyModel | Base recuperada; maturidade a detalhar. |
+| Percepção e comunicação | ShyVision, ShyVoice | Planejados. |
+| Criação visual | ShyImage, ShyPhoto, ShyGraphics | Planejados. |
+| Multimídia | ShyVideo, ShyAudio, ShyAnimate | Planejados. |
+| Produção e simulação | ShyRender, ShyEngine, Shya Studio | Planejados. |
+| Integrações | WhatsApp, Instagram, Discord | Fontes recuperados; escopo individual a confirmar. |
+
+[Cognição, memória e autonomia](cognicao.md) · [Engenharia do ShyCore](shycore.md) · [Pesquisa neural](pesquisa-neural.md)

@@ -22,3 +22,10 @@ Unir capacidade real, transparência técnica e autonomia autorizada. Validar me
 ## Nota editorial
 
 As imagens são ilustrações estáticas e mockups conceituais. Não representam a interface definitiva, métricas reais, screenshots ou logotipo oficial. A documentação será atualizada conforme novos marcos sejam confirmados.
+
+
+## Pesquisa do motor de próxima geração — 04/12/2026
+
+A investigação atual registra componentes experimentais em C, C++, Rust, CUDA e Python, incluindo ABI nativa, buffers CPU/GPU, carregador GGUF, tokenização, sampler e inferência independente em CPU e CUDA. A otimização do prefill e o estudo da paridade continuam abertos. Os protótipos não foram promovidos integralmente ao runtime padrão.
+
+[Engenharia detalhada](shycore.md) · [Resultados e metodologia](pesquisa-neural.md)
