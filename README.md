@@ -48,7 +48,7 @@ A proposta reúne conversa, projetos, ferramentas e aprendizado. A Shiyori coord
 
 ![ShyCore e Shiy](assets/shycore.svg)
 
-ShyCore é o motor em desenvolvimento; Shiy identifica a família de modelos. Um motor próprio não torna automaticamente próprios os pesos utilizados. A engenharia distingue componentes independentes, caminhos de transição e dependências externas. Origem, licenciamento e avaliação importam tanto quanto desempenho.
+ShyCore é o motor em desenvolvimento; Shiy identifica a família de modelos. Um motor próprio não torna automaticamente próprios os pesos utilizados. A engenharia do núcleo próprio avança por validação matemática, desempenho e interoperabilidade. A procedência dos modelos e das dependências permanece documentada separadamente.
 
 ![Engenharia híbrida](assets/motor-hibrido.svg)
 
