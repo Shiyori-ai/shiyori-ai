@@ -10,14 +10,14 @@
 
 **ShyCore** é o motor neural: carrega modelos, organiza tensores, processa entradas e calcula a distribuição de probabilidades do próximo token. **Shiy** é a família de modelos e perfis neurais da Shiyori. A identidade, memória e ferramentas compõem uma camada mais ampla de cognição.
 
-Um motor pode executar pesos de terceiros sem que esses pesos se tornem próprios. A plataforma atual distingue o caminho operacional de transição, que utiliza llama.cpp e GGML, e o caminho independente em desenvolvimento. Os ensaios independentes utilizam, entre outros, um GGUF derivado da família Qwen MoE. Não se declara que esse modelo tenha sido treinado do zero pela Shiyori.
+Um motor pode executar pesos de terceiros sem que esses pesos se tornem próprios. Esta página apresenta o núcleo independente em desenvolvimento. A [nota de procedência técnica](https://github.com/Shiyori-ai/ShyCore/blob/main/docs/procedencia.md) do repositório oficial distingue os protótipos internos e suas dependências. Os ensaios independentes utilizam, entre outros, um GGUF derivado da família Qwen MoE. Não se declara que esse modelo tenha sido treinado do zero pela Shiyori.
 
 ## 2. A arquitetura multilíngue
 
 | Tecnologia | Papel na engenharia | Evidência e estado |
 |---|---|---|
 | C | Contrato binário comum (ABI), integração com consumidores nativos e possíveis kernels CPU | Consumidores C e contratos experimentais testados; não significa que todo o núcleo esteja escrito em C. |
-| C++ | Tensores, matemática, projeções quantizadas, inferência nativa e gerenciamento de buffers | Núcleo CPU independente e caminho operacional de transição compilados e exercitados. |
+| C++ | Tensores, matemática, projeções quantizadas, inferência nativa e gerenciamento de buffers | Núcleo CPU independente compilado e exercitado em ensaios reais. |
 | Rust | Leitura e indexação GGUF, amostragem, integração segura de buffers; futuros serviços de memória e coordenação | Leitor, sampler e consumidores da ABI testados; integração integral ao runtime ainda em evolução. |
 | CUDA C++ | Kernels GPU, operações paralelas, fusão matemática e residência de dados | Kernels e encadeamento experimental validados em GPU real; novos candidatos continuam em avaliação. |
 | Python | Referência matemática, pesquisa, instrumentação, experimentação e treinamento | Referências e decodificadores experimentais utilizados em testes reais. |
