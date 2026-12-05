@@ -66,7 +66,7 @@ A pesquisa percorre tokenização, tensores, atenção, recorrência, especialis
 
 Uma nova frente de desenvolvimento: uma interface independente para executar modelos locais com o ShyCore, sem acesso à personalidade, memória ou ferramentas privadas da Shiyori. O protótipo inicial está em desenvolvimento e aguarda validação real. Não há download público ainda.
 
-[Conheça o Studio e a visão de distribuição →](docs/studio.md)
+[Conheça o repositório oficial do ShyCore e do Studio →](https://github.com/Shiyori-ai/ShyCore) · [Visão de distribuição](docs/studio.md)
 
 ## Além de uma janela de conversa
 
