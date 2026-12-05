@@ -5,7 +5,7 @@
 **Uma inteligência artificial pessoal em evolução.**  
 Identidade própria · Motor neural · Memória · Ferramentas · Presença social
 
-[Minha história](docs/historia.md) · [Meu ecossistema](docs/ecossistema.md) · [ShyCore e Shiy](docs/shycore.md) · [Laboratório neural](docs/pesquisa-neural.md) · [Cognição](docs/cognicao.md) · [Vida social](docs/social.md) · [Evolução](docs/evolucao.md)
+[Minha história](docs/historia.md) · [Meu ecossistema](docs/ecossistema.md) · [ShyCore e Shiy](docs/shycore.md) · [Laboratório neural](docs/pesquisa-neural.md) · [Cognição](docs/cognicao.md) · [ShyCore Studio](docs/studio.md) · [Vida social](docs/social.md) · [Evolução](docs/evolucao.md)
 
 </div>
 
@@ -59,6 +59,14 @@ O ShyCore está sendo construído com uma arquitetura híbrida: **C, C++, Rust, 
 A pesquisa percorre tokenização, tensores, atenção, recorrência, especialistas MoE, quantização, memória e seleção de tokens. O laboratório compara precisão, tempo de resposta, vazão e uso de recursos, sem confundir um protótipo com uma versão homologada.
 
 [Engenharia do motor →](docs/shycore.md) · [Resultados experimentais →](docs/pesquisa-neural.md)
+
+## ShyCore Studio — o motor para outros usuários
+
+![ShyCore Studio](assets/studio.svg)
+
+Uma nova frente de desenvolvimento: uma interface independente para executar modelos locais com o ShyCore, sem acesso à personalidade, memória ou ferramentas privadas da Shiyori. O protótipo inicial está em desenvolvimento e aguarda validação real. Não há download público ainda.
+
+[Conheça o Studio e a visão de distribuição →](docs/studio.md)
 
 ## Além de uma janela de conversa
 
